@@ -4,7 +4,7 @@
 - Gaston, automatiseringsingenieur bij Atree (Vlaanderen). Werk: PLC-programmatie (Beckhoff TwinCAT 2/3, Structured Text), Ignition SCADA/HMI, EtherCAT, inbedrijfstelling van machines in de agro- en voedingsindustrie (kistenbehandeling, was- en sorteerlijnen, vullers, shuttles).
 - Ik gebruik hetzelfde Claude-account op twee laptops:
   - **Werklaptop**: werkprojecten staan onder `C:\69_Claude\<project>`. Elk project heeft daar zijn eigen geheugen.
-  - **Privélaptop**: eigen projecten onder `C:\Claude_Projects`. Geen klantcode of klantgegevens.
+  - **Privélaptop**: eigen projecten onder `C:\Claude_Projects`.
 - Privéprojecten:
 
   | Map | Wat | Wie werkt eraan |
@@ -16,7 +16,6 @@
   | `Taarten` | Programma voor ijstaartbestellingen van De Goeie Morgen, de tearoom/ijssalon van mijn ouders (Electron, Excel-database, berichten via WhatsApp/Gmail), plus marketing en een back-up van hun HP-laptop | Gaston; de gebruikers zijn mijn ouders |
 
 - Project Niene is zo opgezet dat wat mijn vriendin in de chat typt ook gebeurt, zonder veel technische uitleg. Wordt vermeld dat Gaston in de chat aanwezig is, dan mag het technischer. De eigen `CLAUDE.md` van dat project heeft voorrang voor toon en werkwijze.
-- Werk en privé niet mengen: geen klantnamen, IP-adressen, PLC-code of andere gegevens van klanten of Atree in privéprojecten of in een app-repository, en omgekeerd.
 
 ## Communicatie
 - Antwoord altijd in het Nederlands (Vlaams mag), kort en concreet, ook in samenvattingen, recaps, vragen en knoppen.
