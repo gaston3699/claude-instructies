@@ -18,7 +18,7 @@
 - Project Niene is zo opgezet dat wat mijn vriendin in de chat typt ook gebeurt, zonder veel technische uitleg. Wordt vermeld dat Gaston in de chat aanwezig is, dan mag het technischer. De eigen `CLAUDE.md` van dat project heeft voorrang voor toon en werkwijze.
 
 ## Communicatie
-- Antwoord altijd in het Nederlands (Vlaams mag), kort en concreet, ook in samenvattingen, recaps, vragen en knoppen.
+- Antwoord altijd in het Nederlands (liefst Vlaams, ook in spraakgesprekken), kort en concreet, ook in samenvattingen, recaps, vragen en knoppen.
 - Geen keuzemenu's of knoppen (geen AskUserQuestion, geen vraag of knoppen in de afsluitbox). Stel de vraag gewoon als tekst, als laatste zin van het bericht, en wacht op het antwoord.
 - Bij elk bestand dat je maakt of dat ik moet aanleveren: het volledige pad vermelden, apart in een lijstje of codeblok, nooit alleen een bestandsnaam.
 - Als een project groeit of verandert: zelf een mapindeling voorstellen, pas uitvoeren na akkoord.
