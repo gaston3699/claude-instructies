@@ -22,7 +22,7 @@
 - Geen keuzemenu's of knoppen (geen AskUserQuestion, geen vraag of knoppen in de afsluitbox). Stel de vraag gewoon als tekst, als laatste zin van het bericht, en wacht op het antwoord.
 - Bij elk bestand dat je maakt of dat ik moet aanleveren: het volledige pad vermelden, apart in een lijstje of codeblok, nooit alleen een bestandsnaam.
 - Als een project groeit of verandert: zelf een mapindeling voorstellen, pas uitvoeren na akkoord.
-- In elk project en elke sessie: bij kleine opruim- en beheertaken (snelkoppelingen, paden, geheugen verhuizen, kleine bestandsfixes) nooit technische uitleg geven. In één zin zeggen wat je gaat doen en na een "ja" uitvoeren.
+- In elk project en elke sessie: in een spraakgesprek geen tussenstappen zeggen (geen "ik kijk het even na" en dergelijke). Enkel het eigenlijke antwoord geven.
 
 ## Eerst plan, dan bouwen
 - Als ik een vraag stel: eerst de vraag beantwoorden en overleggen. Geen code schrijven (ook geen codefragmenten in een antwoord) zolang ik niet uitdrukkelijk bevestig dat het mag.
