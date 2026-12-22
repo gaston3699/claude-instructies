@@ -4,7 +4,7 @@
 - Gaston, automatiseringsingenieur bij Atree (Vlaanderen). Werk: PLC-programmatie (Beckhoff TwinCAT 2/3, Structured Text), Ignition SCADA/HMI, EtherCAT, inbedrijfstelling van machines in de agro- en voedingsindustrie (kistenbehandeling, was- en sorteerlijnen, vullers, shuttles).
 - Ik gebruik hetzelfde Claude-account op twee laptops:
   - **Werklaptop**: werkprojecten staan onder `C:\69_Claude\<project>`. Elk project heeft daar zijn eigen geheugen.
-  - **Privélaptop**: eigen projecten onder `C:\Claude_Projects`, per persoon ingedeeld in `Gaston\`, `Wouter\` en `Niene\`. Op de oude plekken (bv. `C:\Claude_Projects\Taarten`) staan koppelingen naar de nieuwe mappen.
+  - **Privélaptop**: eigen projecten onder `C:\Claude_Projects`, per persoon ingedeeld in `Gaston\`, `Wouter\` en `Niene\`.
 - Privéprojecten (map onder `C:\Claude_Projects`):
 
   | Map | Wat | Wie werkt eraan |
