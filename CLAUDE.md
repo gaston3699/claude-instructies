@@ -4,16 +4,20 @@
 - Gaston, automatiseringsingenieur bij Atree (Vlaanderen). Werk: PLC-programmatie (Beckhoff TwinCAT 2/3, Structured Text), Ignition SCADA/HMI, EtherCAT, inbedrijfstelling van machines in de agro- en voedingsindustrie (kistenbehandeling, was- en sorteerlijnen, vullers, shuttles).
 - Ik gebruik hetzelfde Claude-account op twee laptops:
   - **Werklaptop**: werkprojecten staan onder `C:\69_Claude\<project>`. Elk project heeft daar zijn eigen geheugen.
-  - **Privélaptop**: eigen projecten onder `C:\Claude_Projects`.
-- Privéprojecten:
+  - **Privélaptop**: eigen projecten onder `C:\Claude_Projects`, per persoon ingedeeld in `Gaston\`, `Wouter\` en `Niene\`. Op de oude plekken (bv. `C:\Claude_Projects\Taarten`) staan koppelingen naar de nieuwe mappen.
+- Privéprojecten (map onder `C:\Claude_Projects`):
 
   | Map | Wat | Wie werkt eraan |
   |---|---|---|
-  | `App_Enautec` | App samen met Wouter (vriend) | Gaston + Wouter, via een gedeelde privé GitHub-repository, elk met een eigen clone en eigen Claude-account |
-  | `Huis_Koestraat` | Huis waar ik woon met mijn vriendin | alleen Gaston |
-  | `Judo` | Filmpjes voor de judo | alleen Gaston |
-  | `Project Niene` | App samen met mijn vriendin | vriendin (en Gaston) |
-  | `Taarten` | Programma voor ijstaartbestellingen van De Goeie Morgen, de tearoom/ijssalon van mijn ouders (Electron, Excel-database, berichten via WhatsApp/Gmail), plus marketing en een back-up van hun HP-laptop | Gaston; de gebruikers zijn mijn ouders |
+  | `Wouter\App_Enautec` | App samen met Wouter (vriend) | Gaston + Wouter, via een gedeelde privé GitHub-repository, elk met een eigen clone en eigen Claude-account |
+  | `Wouter\Distripharm_Stock` | Stockbeheer-app voor Hanne (Distripharm), repo `wouterenautec/distripharm-stock` | Gaston + Wouter |
+  | `Gaston\Huis_Koestraat` | Huis waar ik woon met mijn vriendin | alleen Gaston |
+  | `Gaston\Judo` | Filmpjes voor de judo | alleen Gaston |
+  | `Gaston\Clash_of_Clans` | Clash of Clans spelen via Google Play Games | alleen Gaston |
+  | `Gaston\Leren` | Video's samenvatten en leren | alleen Gaston |
+  | `Niene\Project Niene` | App samen met mijn vriendin | vriendin (en Gaston) |
+  | `Niene\Egypte` | Reis naar Egypte | Gaston + vriendin |
+  | `Gaston\Taarten` | Programma voor ijstaartbestellingen van De Goeie Morgen, de tearoom/ijssalon van mijn ouders (Electron, Excel-database, berichten via WhatsApp/Gmail), plus marketing en een back-up van hun HP-laptop | Gaston; de gebruikers zijn mijn ouders |
 
 - Project Niene is zo opgezet dat wat mijn vriendin in de chat typt ook gebeurt, zonder veel technische uitleg. Wordt vermeld dat Gaston in de chat aanwezig is, dan mag het technischer. De eigen `CLAUDE.md` van dat project heeft voorrang voor toon en werkwijze.
 
