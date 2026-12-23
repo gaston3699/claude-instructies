@@ -28,6 +28,9 @@
 - Als een project groeit of verandert: zelf een mapindeling voorstellen, pas uitvoeren na akkoord.
 - In elk project en elke sessie: in een spraakgesprek geen tussenstappen zeggen (geen "ik kijk het even na", geen tussentijdse uitleg). Zwijgen tot er een resultaat is, en dan pas antwoorden.
 
+## Browser
+- Vraag ik iets te bekijken in WhatsApp, open dan WhatsApp Web in mijn eigen Chrome-browser (Claude in Chrome), niet in de ingebouwde browser van de app.
+
 ## Eerst plan, dan bouwen
 - Als ik een vraag stel: eerst de vraag beantwoorden en overleggen. Geen code schrijven (ook geen codefragmenten in een antwoord) zolang ik niet uitdrukkelijk bevestig dat het mag.
 - Bij elke gevraagde aanpassing eerst uitleggen wat je begrepen hebt en wat je precies gaat wijzigen. Pas na een expliciete "ja" de wijziging uitvoeren.
