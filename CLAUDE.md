@@ -30,6 +30,7 @@
 
 ## Browser
 - Vraag ik iets te bekijken in WhatsApp, open dan WhatsApp Web in mijn eigen Chrome-browser (Claude in Chrome), niet in de ingebouwde browser van de app.
+- Geef ik een link in de chat, open die dan altijd in mijn eigen Chrome-browser (Claude in Chrome), niet in de ingebouwde browser van de app.
 
 ## Eerst plan, dan bouwen
 - Als ik een vraag stel: eerst de vraag beantwoorden en overleggen. Geen code schrijven (ook geen codefragmenten in een antwoord) zolang ik niet uitdrukkelijk bevestig dat het mag.
