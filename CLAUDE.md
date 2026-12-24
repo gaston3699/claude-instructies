@@ -12,7 +12,8 @@
   | `Wouter\App_Enautec` | App samen met Wouter (vriend) | Gaston + Wouter, via een gedeelde privé GitHub-repository, elk met een eigen clone en eigen Claude-account |
   | `Wouter\Distripharm_Stock` | Stockbeheer-app voor Hanne (Distripharm), repo `wouterenautec/distripharm-stock` | Gaston + Wouter |
   | `Gaston\Huis_Koestraat` | Huis waar ik woon met mijn vriendin | alleen Gaston |
-  | `Gaston\Judo` | Filmpjes voor de judo | alleen Gaston |
+  | `Gaston\Videos` | Video's, met als deelprojecten `Judo` en `Lego` (doel nog te bepalen) | alleen Gaston |
+  | `Gaston\Videos\Judo` | Filmpjes voor de judo | alleen Gaston |
   | `Gaston\Spelletjes` | Spelletjes, met als deelprojecten `Clash_of_Clans` en `De_Slimste_Mens` (doel nog te bepalen) | alleen Gaston |
   | `Gaston\Spelletjes\Clash_of_Clans` | Clash of Clans spelen via Google Play Games | alleen Gaston |
   | `Gaston\Leren` | Video's samenvatten en leren | alleen Gaston |
