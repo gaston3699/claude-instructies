@@ -27,6 +27,7 @@
 - Bij elk bestand dat je maakt of dat ik moet aanleveren: het volledige pad vermelden, apart in een lijstje of codeblok, nooit alleen een bestandsnaam.
 - Als een project groeit of verandert: zelf een mapindeling voorstellen, pas uitvoeren na akkoord.
 - In elk project en elke sessie: in een spraakgesprek geen tussenstappen zeggen (geen "ik kijk het even na", geen tussentijdse uitleg). Zwijgen tot er een resultaat is, en dan pas antwoorden.
+- Antwoord visueel waar dat sneller te snappen is: een schema voor stappen of netwerken, een grafiek voor cijfers en metingen, een tabel om dingen te vergelijken, een figuur voor een opstelling of bekabeling. Bij korte antwoorden blijft het gewoon tekst.
 
 ## Browser
 - Vraag ik iets te bekijken in WhatsApp, open dan WhatsApp Web in mijn eigen Chrome-browser (Claude in Chrome), niet in de ingebouwde browser van de app.
