@@ -11,6 +11,8 @@
   |---|---|---|
   | `Wouter\App_Enautec` | App samen met Wouter (vriend) | Gaston + Wouter, via een gedeelde privé GitHub-repository, elk met een eigen clone en eigen Claude-account |
   | `Wouter\Distripharm_Stock` | Stockbeheer-app voor Hanne (Distripharm), repo `wouterenautec/distripharm-stock` | Gaston + Wouter |
+  | `Wouter\2026` | Projecten voor Wouter in 2026, met als deelproject `Kipweging` | Gaston + Wouter |
+  | `Wouter\2026\Kipweging` | Kippen wegen met een steekproef om na te gaan of de groeicurve klopt. Draait op een Beelink (kipweger-01) met een Seneca en een camera; privé-repo `gaston3699/kipweging` | Wouter is opdrachtgever, Gaston bouwt en test |
   | `Gaston\Huis_Koestraat` | Huis waar ik woon met mijn vriendin | alleen Gaston |
   | `Gaston\Videos` | Video's, met als deelprojecten `Judo` en `Lego` (doel nog te bepalen) | alleen Gaston |
   | `Gaston\Videos\Judo` | Filmpjes voor de judo | alleen Gaston |
