@@ -13,7 +13,8 @@
   | `Wouter\Distripharm_Stock` | Stockbeheer-app voor Hanne (Distripharm), repo `wouterenautec/distripharm-stock` | Gaston + Wouter |
   | `Gaston\Huis_Koestraat` | Huis waar ik woon met mijn vriendin | alleen Gaston |
   | `Gaston\Judo` | Filmpjes voor de judo | alleen Gaston |
-  | `Gaston\Clash_of_Clans` | Clash of Clans spelen via Google Play Games | alleen Gaston |
+  | `Gaston\Spelletjes` | Spelletjes, met als deelprojecten `Clash_of_Clans` en `De_Slimste_Mens` (doel nog te bepalen) | alleen Gaston |
+  | `Gaston\Spelletjes\Clash_of_Clans` | Clash of Clans spelen via Google Play Games | alleen Gaston |
   | `Gaston\Leren` | Video's samenvatten en leren | alleen Gaston |
   | `Niene\Project Niene` | App samen met mijn vriendin | vriendin (en Gaston) |
   | `Niene\Egypte` | Reis naar Egypte | Gaston + vriendin |
